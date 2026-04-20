@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VaultDrop - Secure and Modern File Sharing</title>
+  <meta name="description" content="A blazing fast, private, and stunningly beautiful file sharing platform.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="landing-body">
+  <!-- Navigation Bar: Glassmorphism style top navigation with logo and links -->
+  <nav class="glass-nav">
+    <div class="nav-content">
+      <div class="logo-mark"><span class="emoji">✨</span> VaultDrop</div>
+      <div class="nav-links">
+        <a href="about.html">How it Works</a>
+        <a href="app.html" class="nav-btn glow-effect">Launch App</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section: Main landing area featuring title, CTA, and animated background/demo -->
+  <main class="hero-section">
+    <!-- Background Elements: Animated floating blobs and mesh grid for visual aesthetics -->
+    <div class="bg-elements">
+      <div class="blob blob-primary"></div>
+      <div class="blob blob-secondary"></div>
+      <div class="mesh-grid"></div>
+    </div>
+
+    <div class="hero-container">
+      <!-- Hero Content: Left side containing the main headings, description, and Call to Action buttons -->
+      <div class="hero-content">
+        <div class="badge fade-up">v2.0 Web Experience</div>
+        <h1 class="hero-title fade-up delay-1">
+          The Future of <span class="text-gradient">File Storage</span> is Here.
+        </h1>
+        <p class="hero-subtitle fade-up delay-2">
+          Drop your files into the vault. Experience seamless, ultra-fast, entirely private data storage crafted with
+          cutting-edge visual aesthetics.
+        </p>
+        <div class="hero-cta-group fade-up delay-3">
+          <a href="app.html" class="cta-primary glow-effect">Get Started Now <span class="arrow">→</span></a>
+          <a href="about.html" class="cta-secondary">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Hero Visual: Right side floating mock UI window demonstrating the file upload flow -->
+      <div class="hero-visual floating">
+        <div class="glass-card visual-card">
+          <div class="card-header">
+            <div class="window-controls">
+              <span class="dot close"></span>
+              <span class="dot minimize"></span>
+              <span class="dot maximize"></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="upload-area-demo">
+              <div class="upload-icon-anim">↑</div>
+              <p>Uploading to Vault Protocol...</p>
+              <div class="progress-bar-wrap">
+                <div class="progress-fill-anim"></div>
+              </div>
+            </div>
+            <div class="demo-files">
+              <div class="demo-file skeleton"></div>
+              <div class="demo-file skeleton short"></div>
+              <div class="demo-file skeleton"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Feature Section: About container explaining the "Why VaultDrop?" value propositions -->
+  <section class="about-container" style="padding-top: 60px; padding-bottom: 60px;">
+    <header class="about-header slide-up" style="margin-bottom: 40px;">
+      <h2 class="text-gradient" style="font-size: 2.5rem;">Why VaultDrop?</h2>
+      <p class="section-subtitle">Experience the next generation of secure file management.</p>
+    </header>
+    <div class="features-grid">
+      <div class="glass-card feature-card fade-up delay-1">
+        <div class="feature-icon"><span class="icon-inner">🛡️</span></div>
+        <h3>Zero-Knowledge Architecture</h3>
+        <p>Your files are securely processed and stored within your browser's local environment. No external
+          servers—just pure privacy.</p>
+      </div>
+      <div class="glass-card feature-card fade-up delay-2">
+        <div class="feature-icon"><span class="icon-inner">🚀</span></div>
+        <h3>Unmatched Speeds</h3>
+        <p>By eliminating cloud uploads, VaultDrop provides instantaneous file access. Manage data with strictly zero
+          latency.</p>
+      </div>
+      <div class="glass-card feature-card fade-up delay-3">
+        <div class="feature-icon"><span class="icon-inner">✨</span></div>
+        <h3>Fluid Experience</h3>
+        <p>Combining modern glassmorphism with buttery-smooth micro-animations, managing files has never felt this
+          premium.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>

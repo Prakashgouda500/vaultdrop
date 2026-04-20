@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VaultDrop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content app-container">
+      <div class="logo">📁 VaultDrop</div>
+      <div class="date" id="current-date"></div>
+    </div>
+  </header>
+
+  <div class="app-container main-content">
+    <div class="summary-strip">
+      <div class="stat-card stat-files">
+        <div class="stat-label">Total Files</div>
+        <div class="stat-value" id="total-files">0</div>
+      </div>
+      <div class="stat-card stat-size">
+        <div class="stat-label">Total Size</div>
+        <div class="stat-value" id="total-size">0 B</div>
+      </div>
+      <div class="stat-card stat-date">
+        <div class="stat-label">Last Uploaded</div>
+        <div class="stat-value" id="last-uploaded">-</div>
+      </div>
+    </div>
+
+    <div class="upload-zone" id="upload-zone">
+      <div class="upload-content">
+        <div class="upload-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+        </div>
+        <div class="upload-text">Drop files here or click to browse</div>
+        <div class="upload-subtext">Supports all file types · Stored securely in your browser</div>
+        <input type="file" id="file-input" multiple hidden>
+        <button class="upload-btn" id="upload-btn">+ Upload Files</button>
+      </div>
+      <div class="progress-indicator hidden" id="progress-indicator">Uploading...</div>
+    </div>
+
+    <div class="search-filter-card">
+      <div class="search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="Search files..." class="search-input">
+      </div>
+      <select id="filter-select" class="filter-select">
+        <option value="all">All Files</option>
+        <option value="images">Images</option>
+        <option value="documents">Documents</option>
+        <option value="videos">Videos</option>
+        <option value="others">Others</option>
+      </select>
+    </div>
+
+    <div class="file-list-container">
+      <div id="empty-state" class="empty-state">
+        <div class="empty-icon">📭</div>
+        <div class="empty-text">No files uploaded yet</div>
+        <div class="empty-subtext">Drag & drop files above to get started</div>
+      </div>
+      <div id="file-list" class="file-list"></div>
+    </div>
+
+    <footer class="footer">
+      <div>VaultDrop · Your files, your control</div>
+      <div class="footer-subtext">Built with HTML · CSS · JS</div>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

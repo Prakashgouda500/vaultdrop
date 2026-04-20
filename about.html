@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About VaultDrop - How it Works</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="about-body">
+  <!-- Background Visuals: Base styling blobs and grid for the About page backdrop -->
+  <div class="bg-elements">
+    <div class="blob blob-about-1"></div>
+    <div class="blob blob-about-2"></div>
+    <div class="mesh-grid"></div>
+  </div>
+
+  <!-- Navigation: Static glassmorphism top navigation -->
+  <nav class="glass-nav static-nav">
+    <div class="nav-content">
+      <div class="logo-mark"><span class="emoji">✨</span> VaultDrop</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="app.html" class="nav-btn glow-effect">Launch App</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Container: Wraps the core informational sections -->
+  <div class="about-container">
+    <!-- Header Section: Page title and subtitle describing the architecture deep dive -->
+    <header class="about-header slide-up">
+      <div class="badge">Architecture</div>
+      <h1 class="text-gradient">How VaultDrop Actually Works</h1>
+      <p class="section-subtitle">A deep dive into secure, client-side data handling optimized for uncompromising privacy and speed.</p>
+    </header>
+
+    <!-- Features Grid: 3-column layout highlighting key selling points (Privacy, Speed, Aesthetics) -->
+    <div class="features-grid">
+      <div class="glass-card feature-card fade-up delay-1">
+        <div class="feature-icon"><span class="icon-inner">🔒</span></div>
+        <h3>100% Client-Side Privacy</h3>
+        <p>Everything stays on your device. We use modern web storage APIs ensuring no file ever hits a remote server without your explicit consent. Your data is your own.</p>
+      </div>
+
+      <div class="glass-card feature-card fade-up delay-2">
+        <div class="feature-icon"><span class="icon-inner">⚡</span></div>
+        <h3>Lightning Fast</h3>
+        <p>Because data bypasses traditional cloud uploads, file transfers and storage access happen instantly right within your browser's isolated context.</p>
+      </div>
+
+      <div class="glass-card feature-card fade-up delay-3">
+        <div class="feature-icon"><span class="icon-inner">🎨</span></div>
+        <h3>Immersive Aesthetics</h3>
+        <p>Engineered with cutting-edge CSS, fluid micro-animations, and striking glassmorphism UI to provide an environment that looks as good as it feels.</p>
+      </div>
+    </div>
+
+    <!-- Architecture Diagram: Visual representation of the local, client-side data workflow -->
+    <div class="architecture-diagram-wrapper fade-up delay-4">
+       <h3>The Workflow</h3>
+       <div class="diagram-box glass-card">
+         <div class="diagram-node user-node">
+           <span class="icon">👤</span><br/>User
+         </div>
+         <div class="diagram-arrow pulse-arrow">➔</div>
+         <div class="diagram-node network-node">
+           <span class="icon">💻</span><br/>Local Browser API
+         </div>
+         <div class="diagram-arrow pulse-arrow">➔</div>
+         <div class="diagram-node vault-node">
+           <span class="icon">🗄️</span><br/>Encrypted Vault
+         </div>
+       </div>
+    </div>
+
+    <!-- Technical Details: In-depth explanation of Local Storage, Security, and Optimization -->
+    <div class="technical-details fade-up delay-1" style="margin-top: 80px; text-align: left; background: rgba(255,255,255,0.03); padding: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.05);">
+      <h3 style="font-size: 2rem; margin-bottom: 28px; font-weight: 800; text-align: center;">Technical Deep Dive</h3>
+      
+      <div style="margin-bottom: 24px;">
+        <h4 style="color: var(--accent-primary); font-size: 1.25rem; margin-bottom: 8px;">1. Local Storage Mechanisms</h4>
+        <p style="color: var(--text-muted); line-height: 1.6;">VaultDrop utilizes modern HTML5 Data APIs. When you drop a file, the File API reads it seamlessly. This data is instantly serialized and stored locally. Because this completely bypasses the network layer, "uploads" are completed at the absolute maximum read speed of your local drive.</p>
+      </div>
+      
+      <div style="margin-bottom: 24px;">
+        <h4 style="color: var(--accent-primary); font-size: 1.25rem; margin-bottom: 8px;">2. Uncompromising Security</h4>
+        <p style="color: var(--text-muted); line-height: 1.6;">Since VaultDrop has zero backend infrastructure, there is no centralized database for bad actors to breach. Your files are forcefully sandboxed within your specific browser profile. Your personal VaultDrop data remains cryptographically isolated from the broader internet.</p>
+      </div>
+      
+      <div>
+        <h4 style="color: var(--accent-primary); font-size: 1.25rem; margin-bottom: 8px;">3. Performance Optimization</h4>
+        <p style="color: var(--text-muted); line-height: 1.6;">The application relies heavily on modern DOM optimization. As your vault scales, intersection observers and strictly optimized rendering algorithms ensure that scrolling through heavyweight files remains impeccably fluid. CSS hardware acceleration offloads animation pressure entirely to your GPU.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="glass-footer">
+    <p>VaultDrop Project · Created for modern web exploration</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
